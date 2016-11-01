@@ -5,8 +5,7 @@
 
 ## 1. Download codes
 - Clone codes in a following repository.
-- [TOAST Haste SDK for .NET](https://github.com/nhnent/haste.sdk.net)
-(https://github.com/nhnent/haste.sdk.net)
+- [TOAST Haste SDK for .NET](https://github.com/nhnent/toast-haste.sdk.dotnet)
 
 ## 2. Install IDE
 - Download and install Visual Studio Community in a following site.
