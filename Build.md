@@ -1,7 +1,7 @@
 > This document has been written based on Visual Studio Community 2015+.
 
 ## 0. Prerequisites
-- **`TOAST Haste SDK for .NET requires .NET client profile 3.5 이상, 혹은 Unity3D 5 이상을 요구합니다.`**
+- **`TOAST Haste SDK for .NET requires .NET client profile 3.5+, or Unity3D 5+`**
 
 ## 1. Download codes
 - Clone codes in a following repository.
